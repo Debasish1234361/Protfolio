@@ -1,6 +1,4 @@
-# 🌟 Personal Portfolio Website
 
-A modern, responsive, and interactive portfolio website built with **React**, **Vite**, and **Tailwind CSS**. This portfolio showcases my skills, projects, achievements, education, and contact information with engaging animations and 3D components.
 
 
 # 🌐 Personal Portfolio Website
@@ -139,45 +137,7 @@ If you like this project, please consider giving it a **⭐ Star** on GitHub. Yo
 
 ---
 
-## ⚙️ Installation
 
-Clone the repository
-
-```bash
-git clone https://github.com/ommprakashjena231/-Portfolio.git
-```
-
-Navigate to the project folder
-
-```bash
-cd -Portfolio
-```
-
-Install dependencies
-
-```bash
-npm install
-```
-
-Start the development server
-
-```bash
-npm run dev
-```
-
-Build for production
-
-```bash
-npm run build
-```
-
-Preview the production build
-
-```bash
-npm run preview
-```
-
----
 
 ## 📷 Portfolio Sections
 
@@ -217,20 +177,5 @@ Contributions are welcome!
 
 ---
 
-## 📜 License
-
-This project is licensed under the MIT License.
-
----
-
-## 👨‍💻 Author
-
-**Om Prakash Jena**
-
-* GitHub: https://github.com/ommprakashjena231
-* LinkedIn: *Add your LinkedIn profile*
-* Email: *Add your email address*
-
----
 
 ⭐ If you like this project, don't forget to **Star** the repository!
