@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alex Rivera — Full-Stack Developer</title>
+<meta name="description" content="Portfolio of Alex Rivera, full-stack developer. Projects, skills, and contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#hero" class="nav__logo">AR<span class="nav__logo-dot">.</span></a>
+
+    <nav class="nav__links" id="navLinks">
+      <a href="#about" class="nav__link"><span class="nav__idx">01</span>About</a>
+      <a href="#skills" class="nav__link"><span class="nav__idx">02</span>Skills</a>
+      <a href="#projects" class="nav__link"><span class="nav__idx">03</span>Projects</a>
+      <a href="#contact" class="nav__link"><span class="nav__idx">04</span>Contact</a>
+      <a href="assets/resume/resume.pdf" class="nav__resume" download>Résumé ↓</a>
+    </nav>
+
+    <div class="nav__controls">
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false">
+        <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4.5"/><path d="M12 2.5v2.6M12 18.9v2.6M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M2.5 12h2.6M18.9 12h2.6M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg>
+        <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a6.8 6.8 0 0 0 10.5 10.5Z"/></svg>
+      </button>
+      <button id="navToggle" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero__inner">
+      <div class="hero__copy">
+        <p class="eyebrow">Full-Stack Developer — Based in Bengaluru, IN</p>
+        <h1 class="hero__title">
+          Alex Rivera<br>
+          <span class="hero__title-accent">builds things that ship.</span>
+        </h1>
+        <p class="hero__role">
+          <span class="prompt">&gt;</span>
+          <span id="roleText" class="role-text">Frontend Engineer</span><span class="cursor">_</span>
+        </p>
+        <p class="hero__lede">
+          I design and build reliable web products end to end — from database schema
+          to the pixel that greets the user. Four years of turning ambiguous briefs
+          into interfaces people actually enjoy using.
+        </p>
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--primary">View Projects</a>
+          <a href="#contact" class="btn btn--ghost">Get in Touch</a>
+        </div>
+      </div>
+
+      <aside class="hero__ledger" aria-label="Quick facts">
+        <div class="ledger__row">
+          <span class="ledger__label">Location</span>
+          <span class="ledger__value">Bengaluru, India</span>
+        </div>
+        <div class="ledger__row">
+          <span class="ledger__label">Experience</span>
+          <span class="ledger__value">4+ years</span>
+        </div>
+        <div class="ledger__row">
+          <span class="ledger__label">Focus</span>
+          <span class="ledger__value">Web Apps · APIs</span>
+        </div>
+        <div class="ledger__row">
+          <span class="ledger__label">Availability</span>
+          <span class="ledger__value ledger__value--live">Open to work</span>
+        </div>
+        <div class="ledger__row">
+          <span class="ledger__label">Stack</span>
+          <span class="ledger__value">React · Node · PostgreSQL</span>
+        </div>
+      </aside>
+    </div>
+    <div class="hero__scroll-cue" aria-hidden="true"><span></span>Scroll</div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="section__head">
+      <span class="section__idx">01</span>
+      <h2 class="section__title">About Me</h2>
+    </div>
+
+    <div class="about__grid">
+      <div class="about__portrait">
+        <div class="portrait__frame">
+          <img src="assets/images/profile-placeholder.svg" alt="Portrait of Alex Rivera" width="360" height="360">
+        </div>
+      </div>
+
+      <div class="about__copy">
+        <p>
+          I'm a full-stack developer who likes the unglamorous parts of software
+          as much as the shiny ones — clean data models, sane error states,
+          a build pipeline that just works. I started out fixing WordPress themes
+          for local businesses and worked my way into building full products
+          used by thousands of people.
+        </p>
+        <blockquote class="pull-quote">
+          "Good software is invisible. It only gets noticed when it breaks —
+          so I try hard to make sure it doesn't."
+        </blockquote>
+        <p>
+          Outside of client work, I contribute to a couple of open-source tooling
+          projects, mentor junior developers through a local coding bootcamp, and
+          spend an unreasonable amount of time tuning my terminal setup.
+        </p>
+
+        <ul class="about__facts">
+          <li><strong>Education</strong><span>B.Tech, Computer Science</span></li>
+          <li><strong>Languages</strong><span>English, Hindi, Spanish (conversational)</span></li>
+          <li><strong>Currently</strong><span>Building a self-hosted analytics tool</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="skills" id="skills">
+    <div class="section__head">
+      <span class="section__idx">02</span>
+      <h2 class="section__title">Skills</h2>
+    </div>
+
+    <div class="skills__grid">
+
+      <div class="skill-group">
+        <h3 class="skill-group__title">Frontend</h3>
+        <ul class="skill-list">
+          <li class="skill"><span class="skill__name">React / Next.js</span><span class="skill__meter"><i style="width:92%"></i></span></li>
+          <li class="skill"><span class="skill__name">JavaScript / TypeScript</span><span class="skill__meter"><i style="width:90%"></i></span></li>
+          <li class="skill"><span class="skill__name">HTML5 / CSS3</span><span class="skill__meter"><i style="width:95%"></i></span></li>
+          <li class="skill"><span class="skill__name">Tailwind CSS</span><span class="skill__meter"><i style="width:85%"></i></span></li>
+        </ul>
+      </div>
+
+      <div class="skill-group">
+        <h3 class="skill-group__title">Backend</h3>
+        <ul class="skill-list">
+          <li class="skill"><span class="skill__name">Node.js / Express</span><span class="skill__meter"><i style="width:88%"></i></span></li>
+          <li class="skill"><span class="skill__name">PostgreSQL / MySQL</span><span class="skill__meter"><i style="width:82%"></i></span></li>
+          <li class="skill"><span class="skill__name">REST &amp; GraphQL APIs</span><span class="skill__meter"><i style="width:86%"></i></span></li>
+          <li class="skill"><span class="skill__name">MongoDB</span><span class="skill__meter"><i style="width:75%"></i></span></li>
+        </ul>
+      </div>
+
+      <div class="skill-group">
+        <h3 class="skill-group__title">Tools &amp; Practices</h3>
+        <ul class="skill-list">
+          <li class="skill"><span class="skill__name">Git / GitHub</span><span class="skill__meter"><i style="width:93%"></i></span></li>
+          <li class="skill"><span class="skill__name">Docker</span><span class="skill__meter"><i style="width:78%"></i></span></li>
+          <li class="skill"><span class="skill__name">CI/CD (GitHub Actions)</span><span class="skill__meter"><i style="width:80%"></i></span></li>
+          <li class="skill"><span class="skill__name">Testing (Jest, Playwright)</span><span class="skill__meter"><i style="width:76%"></i></span></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="skills__tags">
+      <span class="tag">Figma</span>
+      <span class="tag">Redis</span>
+      <span class="tag">AWS</span>
+      <span class="tag">Vite</span>
+      <span class="tag">Stripe API</span>
+      <span class="tag">Webpack</span>
+      <span class="tag">Linux</span>
+      <span class="tag">Agile / Scrum</span>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="projects" id="projects">
+    <div class="section__head">
+      <span class="section__idx">03</span>
+      <h2 class="section__title">Projects</h2>
+    </div>
+
+    <div class="projects__grid">
+
+      <article class="project-card">
+        <div class="project-card__media">
+          <img src="assets/images/project-placeholder-1.svg" alt="Screenshot of Ledger, a budgeting app" loading="lazy">
+        </div>
+        <div class="project-card__body">
+          <h3 class="project-card__title">Ledger</h3>
+          <p class="project-card__desc">A privacy-first budgeting app with shared households, recurring bill tracking, and offline-first sync.</p>
+          <div class="project-card__tags">
+            <span class="tag tag--sm">React</span>
+            <span class="tag tag--sm">Node.js</span>
+            <span class="tag tag--sm">PostgreSQL</span>
+          </div>
+          <div class="project-card__links">
+            <a href="#" class="link-arrow">Live Site ↗</a>
+            <a href="#" class="link-arrow">Source ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card__media">
+          <img src="assets/images/project-placeholder-2.svg" alt="Screenshot of Kanbanly, a task board" loading="lazy">
+        </div>
+        <div class="project-card__body">
+          <h3 class="project-card__title">Kanbanly</h3>
+          <p class="project-card__desc">Drag-and-drop project board with real-time collaboration, built to feel instant even on flaky connections.</p>
+          <div class="project-card__tags">
+            <span class="tag tag--sm">Next.js</span>
+            <span class="tag tag--sm">WebSockets</span>
+            <span class="tag tag--sm">MongoDB</span>
+          </div>
+          <div class="project-card__links">
+            <a href="#" class="link-arrow">Live Site ↗</a>
+            <a href="#" class="link-arrow">Source ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card__media">
+          <img src="assets/images/project-placeholder-3.svg" alt="Screenshot of Pico Analytics dashboard" loading="lazy">
+        </div>
+        <div class="project-card__body">
+          <h3 class="project-card__title">Pico Analytics</h3>
+          <p class="project-card__desc">A lightweight, self-hosted alternative to Google Analytics with a 2KB tracking script and a clean dashboard.</p>
+          <div class="project-card__tags">
+            <span class="tag tag--sm">TypeScript</span>
+            <span class="tag tag--sm">Express</span>
+            <span class="tag tag--sm">Docker</span>
+          </div>
+          <div class="project-card__links">
+            <a href="#" class="link-arrow">Live Site ↗</a>
+            <a href="#" class="link-arrow">Source ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card__media">
+          <img src="assets/images/project-placeholder-4.svg" alt="Screenshot of Recipe Radar app" loading="lazy">
+        </div>
+        <div class="project-card__body">
+          <h3 class="project-card__title">Recipe Radar</h3>
+          <p class="project-card__desc">Search recipes by the ingredients already in your fridge, with smart substitutions and pantry tracking.</p>
+          <div class="project-card__tags">
+            <span class="tag tag--sm">React Native</span>
+            <span class="tag tag--sm">GraphQL</span>
+            <span class="tag tag--sm">Redis</span>
+          </div>
+          <div class="project-card__links">
+            <a href="#" class="link-arrow">Live Site ↗</a>
+            <a href="#" class="link-arrow">Source ↗</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact">
+    <div class="section__head">
+      <span class="section__idx">04</span>
+      <h2 class="section__title">Contact</h2>
+    </div>
+
+    <div class="contact__grid">
+      <form class="contact__form" id="contactForm" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required autocomplete="name">
+          <span class="field__error" id="nameError"></span>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required autocomplete="email">
+          <span class="field__error" id="emailError"></span>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <span class="field__error" id="messageError"></span>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+        <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+
+      <aside class="contact__aside">
+        <div class="contact__direct">
+          <h3>Prefer email?</h3>
+          <a href="mailto:hello@alexrivera.dev" class="contact__email">hello@alexrivera.dev</a>
+          <p class="contact__note">I usually reply within one or two business days.</p>
+        </div>
+
+        <div class="contact__social">
+          <h3>Elsewhere</h3>
+          <ul class="social-list">
+            <li>
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-link">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.98 5.24.98 11.5c0 4.98 3.23 9.2 7.71 10.69.56.1.77-.24.77-.54 0-.27-.01-1.16-.02-2.11-3.14.68-3.8-1.34-3.8-1.34-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.68.08-.68 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.51-.29-5.15-1.26-5.15-5.6 0-1.24.44-2.25 1.16-3.05-.12-.29-.5-1.45.11-3.02 0 0 .95-.3 3.11 1.16a10.8 10.8 0 0 1 5.66 0c2.16-1.46 3.11-1.16 3.11-1.16.61 1.57.23 2.73.11 3.02.72.8 1.16 1.81 1.16 3.05 0 4.35-2.64 5.31-5.16 5.59.4.35.76 1.04.76 2.1 0 1.52-.01 2.74-.01 3.11 0 .3.2.65.78.54A11.02 11.02 0 0 0 23 11.5C23 5.24 18.27.5 12 .5Z"/></svg>
+                GitHub
+              </a>
+            </li>
+            <li>
+              <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-link">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.15 1.45-2.15 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.8 0 0 .78 0 1.75v20.5C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.75V1.75C24 .78 23.2 0 22.22 0Z"/></svg>
+                LinkedIn
+              </a>
+            </li>
+            <li>
+              <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" class="social-link">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.64 4.56c-.83.37-1.72.62-2.66.73a4.66 4.66 0 0 0 2.04-2.57 9.3 9.3 0 0 1-2.95 1.13 4.64 4.64 0 0 0-7.9 4.23A13.16 13.16 0 0 1 1.64 3.16a4.64 4.64 0 0 0 1.44 6.19 4.6 4.6 0 0 1-2.1-.58v.06a4.64 4.64 0 0 0 3.72 4.55 4.66 4.66 0 0 1-2.1.08 4.64 4.64 0 0 0 4.33 3.22A9.32 9.32 0 0 1 0 18.57a13.15 13.15 0 0 0 7.12 2.09c8.54 0 13.21-7.08 13.21-13.22 0-.2 0-.4-.01-.6a9.44 9.44 0 0 0 2.32-2.42v.14Z"/></svg>
+                Twitter / X
+              </a>
+            </li>
+            <li>
+              <a href="https://dribbble.com/" target="_blank" rel="noopener noreferrer" class="social-link">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.38 0 0 5.38 0 12s5.38 12 12 12 12-5.38 12-12S18.62 0 12 0Zm7.94 5.53a10.2 10.2 0 0 1 2.35 6.5c-.33-.07-3.7-.75-7.1-.32-.08-.18-.15-.37-.24-.56-.21-.5-.44-.99-.68-1.47 3.75-1.53 5.45-3.72 5.67-4.15ZM12 1.78c2.5 0 4.78.93 6.52 2.46-.18.26-1.7 2.32-5.32 3.7A56.6 56.6 0 0 0 8.72 2c1.03-.28 2.11-.44 3.28-.44a10 10 0 0 1 0 .22ZM6.98 2.7a54.4 54.4 0 0 1 4.4 5.95c-5.56 1.48-10.46 1.46-10.98 1.46A10.25 10.25 0 0 1 6.98 2.7ZM1.78 12v-.28c.5.01 6.28.08 12.2-1.7.34.67.66 1.35.95 2.03-.16.05-.32.09-.47.14-6.11 1.98-9.36 7.4-9.63 7.86A10.2 10.2 0 0 1 1.78 12Zm10.22 10.22c-2.28 0-4.39-.77-6.07-2.06.21-.44 2.6-5.14 8.31-7.08.03-.01.05-.02.08-.02a44.8 44.8 0 0 1 2.4 8.56 10.16 10.16 0 0 1-4.72 1.6Zm6.5-2.7a46.6 46.6 0 0 0-2.19-8.02c3.2-.5 6 .32 6.34.43a10.24 10.24 0 0 1-4.15 7.59Z"/></svg>
+                Dribbble
+              </a>
+            </li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>&copy; <span id="year"></span> Alex Rivera. Built from scratch, no templates.</p>
+  <a href="#hero" class="footer__top">Back to top ↑</a>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
